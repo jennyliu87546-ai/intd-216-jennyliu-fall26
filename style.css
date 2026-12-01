@@ -1,0 +1,153 @@
+body {
+    position: relative;
+    background-color: #fcf8e8;
+    color: #fcf8e8;
+    font-family: "Scada", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("real background image.png");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: contain;
+    opacity: 0.8;
+    z-index: -1;
+    pointer-events: none;
+}
+
+header h1 { 
+    font-size: 48px;
+    line-height: 1.2;
+    color:#422617;
+
+}
+
+h2 {
+    font-size: 48px;
+    line-height: 32px;
+    background-color: #879D05;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 0 0 16px 0;
+}
+
+p {
+    color: #2b1742;
+    margin: 0 0 16px 0;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: #879D05
+}
+
+header h1,
+header p,
+main,
+footer {
+    max-width: 720px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+header {
+    padding-top: 48px;
+    color:#422617;
+}
+
+header img{
+    display: block;
+    width: 80%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto 32px auto;
+}
+
+header p{
+    color:#a37f3b;
+}
+
+nav{
+    padding-bottom: 16px;
+    border-bottom: 2px solid #521f00;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+    list-style: none;
+    margin 0;
+    padding 0;
+}
+
+nav a{
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: none;
+    text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+nav a:hover{
+    background-color:#a37f3b;
+    color:#fcf8e8;
+}
+section {
+    padding-top: 60px;
+}
+
+figure {
+    margin: 32px 0 0 0 0;
+    background:#fcf8e8;
+}
+figure img, 
+figure video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 7px solid #ac702b;
+    box-shadow: 0 4px 8px #6b6358;
+}
+figcaption {
+    font-size: 14px;
+    line-height: 20px;
+    color:rgb(210, 128, 46)
+    margin-top: 8px;
+}
+
+footer {
+    margin-top: 64px;
+    padding: 32px 0 32px 0;
+    border-top: 1px solid #a37f3b;
+    font-size: 14px;
+    line-height: 20px;
+    color:#879D05;
+}
+
+footer a{
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: none;
+    text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+footer a:hover{
+    background-color:#a37f3b;
+    color:#fcf8e8;
+}
+
+footer p {
+    margin: 0 0 8px 0;
+}
